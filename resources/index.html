@@ -10,10 +10,15 @@
   />
   <link rel="icon" type="image/png" href="../assets/optimized/favicon-96-25c9d480dc3a.png" data-source-href="../assets/favicon.png" />
   <link rel="shortcut icon" href="../assets/optimized/favicon-96-25c9d480dc3a.png" data-source-href="../assets/favicon.png" />
-  <link rel="stylesheet" href="../styles.css" />
-  <link rel="preload" href="../assets/fonts/general-variable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="../assets/fonts/cabinet-variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preconnect" href="https://use.typekit.net" crossorigin />
+<link rel="preconnect" href="https://p.typekit.net" crossorigin />
+<link rel="preload" as="style" href="https://use.typekit.net/zmn3juo.css" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://use.typekit.net/zmn3juo.css" /></noscript>
+<link rel="stylesheet" href="../adobe-typography.css?v=1" />
+<link rel="stylesheet" href="../styles.css" />
   <link rel="stylesheet" href="../enhancements.css?v=6" />
+  <link rel="stylesheet" href="/nav-categories.css" />
+  <script src="/nav-categories.js" defer></script>
   <script src="../site-details.js?v=1" defer></script>
   <script src="../motion.js?v=6" defer></script>
 </head>
@@ -33,11 +38,12 @@
 
     <ul class="nav-links" id="navLinks">
       <li><a href="/">Home</a></li>
-      <li><a href="/resources/">Resources</a></li>
-      <li><a href="#games">Games</a></li>
-      <li><a href="#newsletter-archive">Archive</a></li>
-      <li><a href="#journal">Journal</a></li>
-      <li><a href="#coming-soon">Coming Soon</a></li>
+      <li><details class="nav-group"><summary>About <span aria-hidden="true">⌄</span></summary><ul class="nav-submenu"><li><a href="/#about">About Us</a></li><li><a href="/#what-we-do">What We Do</a></li><li><a href="/#team">Our Team</a></li></ul></details></li>
+      <li><a href="/hackathon/">Hackathon</a></li>
+      <li><details class="nav-group"><summary>Resources <span aria-hidden="true">⌄</span></summary><ul class="nav-submenu"><li><a href="/resources/" aria-current="page">All Resources</a></li><li><a href="/resources/#games">Games</a></li><li><a href="/opportunities.html">Opportunities</a></li><li><a href="/resources/#newsletter-archive">Newsletter Archive</a></li><li><a href="/resources/#journal">Journal</a></li><li><a href="/resources/#coming-soon">Coming Soon</a></li></ul></details></li>
+      <li><a href="/#events">Events</a></li>
+      <li><a href="/#join">Join</a></li>
+      <li><a href="/#contact">Contact</a></li>
     </ul>
     </nav>
   </header>
@@ -51,6 +57,20 @@
           Explore newsletters, STEM insights, and educational resources from the STEM2Connect community.
         </p>
         <a class="button button-ghost resources-home-link" href="/">Back to Home</a>
+      </div>
+    </section>
+
+    <section class="section" id="educational-resources" aria-labelledby="educational-resources-title">
+      <div class="container">
+        <p class="section-label">Explore beyond STEM2Connect</p>
+        <h2 id="educational-resources-title">More places to learn</h2>
+        <article class="resource-card" style="padding:2rem;max-width:850px;margin-top:1.5rem">
+          <p class="section-label">Educational resource</p>
+          <h3>STEM Ascent</h3>
+          <p>STEM Ascent is a nonprofit organization dedicated to making STEM education more accessible through free educational resources, hands-on learning opportunities, and career exploration programs for students and educators.</p>
+          <p><strong>2026 Chemistry Communication Contest:</strong> High school students can explain a chemistry topic through an article, infographic, or video. Entries close November 27 at 11:59 PM Pacific. Check the official page for eligibility, requirements, and AI-use rules.</p>
+          <p><a class="button button-ghost" href="https://stemascent.org/" target="_blank" rel="noopener noreferrer">Explore STEM Ascent</a> <a class="button button-ghost" href="https://stemascent.org/success-programs/2026-stemascent-chemistry-communication-contest/" target="_blank" rel="noopener noreferrer">View the contest</a></p>
+        </article>
       </div>
     </section>
 
