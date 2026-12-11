@@ -18,8 +18,7 @@
   <link rel="stylesheet" href="cinematic-sections.css?v=2" />
   <link rel="stylesheet" href="sketchbook.css?v=1" />
   <link rel="stylesheet" href="sketch-sections.css?v=2" />
-  <link rel="stylesheet" href="sponsors.css?v=2" />
-  <script type="module" src="sponsors.js?v=2"></script>
+  <link rel="stylesheet" href="sponsors.css?v=3" />
   <script type="module" src="../hackathon-motion.js?v=4"></script>
   <script type="module" src="neural-engine.js?v=3"></script>
 </head>
@@ -128,13 +127,16 @@
       <div class="sponsor-band-heading">
         <h2 id="sponsors-title">Sponsors</h2>
         <span class="sponsor-heading-note">Good ideas deserve a place in the world.</span>
-        <div class="sponsor-controls" hidden>
-          <span class="sponsor-count"></span>
-          <button type="button" class="sponsor-previous" aria-label="Previous sponsor" aria-controls="sponsor-rail"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m11 5-5 5 5 5M6 10h10"/></svg></button>
-          <button type="button" class="sponsor-next" aria-label="Next sponsor" aria-controls="sponsor-rail"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m9 5 5 5-5 5M14 10H4"/></svg></button>
-        </div>
       </div>
-      <div class="sponsor-rail" id="sponsor-rail" role="list" aria-label="Hackathon sponsors" tabindex="0">
+      <ul class="sponsor-index" aria-label="Jump to a sponsor">
+        <li><a href="#xyz-sponsor-title">.xyz</a></li>
+        <li><a href="#fulminare-partner-title">Fulminare</a></li>
+        <li><a href="#codecrafters-sponsor-title">CodeCrafters</a></li>
+        <li><a href="#devswarm-sponsor-title">DevSwarm</a></li>
+        <li><a href="#adaption-sponsor-title">Adaption</a></li>
+        <li><a href="#tin-computer-sponsor-title">Tin Computer</a></li>
+      </ul>
+      <div class="sponsor-grid" role="list" aria-label="Hackathon sponsors">
       <article class="sponsor-feature" role="listitem" aria-labelledby="xyz-sponsor-title" style="--sponsor-brand-bg: #a9d044; --sponsor-brand-ink: #451b53">
         <a class="sponsor-brand" href="https://gen.xyz/" target="_blank" rel="noopener noreferrer" aria-label="Visit .xyz, our domain sponsor (opens in a new tab)">
           <span class="sponsor-logo-stage"><img src="../assets/sponsors/xyz-logo.png" alt=".xyz" width="140" height="140" decoding="async" /></span>
@@ -142,7 +144,7 @@
         </a>
         <div class="sponsor-story">
           <p class="sponsor-eyebrow"><span aria-hidden="true"></span> Domain sponsor</p>
-          <h3 id="xyz-sponsor-title">Your idea. A place on the web.</h3>
+          <h3 id="xyz-sponsor-title">.xyz</h3>
           <p class="sponsor-description">Up to 44 eligible submitting teams can each receive one free .xyz domain for the first year, first come, first served. Six of the 50 sponsored domains are reserved as extra prizes: three for first place, two for second and one for third.</p>
           <div class="sponsor-domain-study" aria-hidden="true">
             <svg class="sponsor-route" viewBox="0 0 96 24" focusable="false"><path d="M1 12h19l8-8h20l10 16h15l8-8h13m-7-6 7 6-7 6"/></svg>
